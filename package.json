@@ -1,7 +1,7 @@
 {
   "name": "clinical-backend",
   "version": "1.0.0",
-  "description": "Clinical – clinic appointment booking API (CS508 graduation project).",
+  "description": "Clinical clinic appointment booking API.",
   "type": "module",
   "main": "src/index.js",
   "scripts": {

@@ -1,6 +1,6 @@
 # Clinical – Backend (API)
 
-The API of **Clinical**, a clinic appointment booking website (CS508 graduation project).
+The API for **Clinical**, a website for finding doctors and booking clinic appointments.
 The website itself lives in the `Clinical` folder.
 
 **Stack:** Node.js + Express 5, Prisma + PostgreSQL (Supabase), bcryptjs, jsonwebtoken, multer, nodemailer, node-cron, cors, dotenv. JavaScript (ES modules) only.

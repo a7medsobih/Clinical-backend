@@ -1,11 +1,11 @@
 # Clinical – Project Context (simple version)
 
-Clinical is a CS508 graduation project: a clinic appointment booking website, built by 5 students.
+Clinical is a clinic appointment booking website, built by 5 students.
 **Two goals, in this order:**
 1. **A clear, friendly user experience and clean screens.** Every user should know what to do on every page without help.
 2. **Simple code.** Students must be able to read, explain and change every file.
 Choose the simplest working solution, with no extra layers, patterns or libraries. Clear code beats clever code.
-The documentation is in `docs/` (`Project Graduation 2026-2027 - Clinical v3.pdf`). Follow its features and database, and **never edit it**.
+The reference documentation is in `docs/`. Follow its features and database, and **never edit it**.
 The screens in chapter 5 (Design Scenarios) are the visual reference for the UI.
 
 ## Roles
